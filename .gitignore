@@ -1,0 +1,19 @@
+# 私人数据（用户填入真实简历/JD 后勿提交）
+data/
+
+# Env
+.env
+.env.local
+.env*.local
+web/.env
+
+# OS
+.DS_Store
+
+# Node (web app)
+web/node_modules/
+web/.next/
+node_modules/
+
+# Build
+*.tsbuildinfo

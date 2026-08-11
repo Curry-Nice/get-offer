@@ -1,0 +1,13 @@
+{
+  "name": "resume-pass",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "scripts": {
+    "postinstall": "pnpm --dir web install",
+    "dev": "pnpm --dir web dev",
+    "build": "pnpm --dir web build",
+    "start": "pnpm --dir web start",
+    "install:web": "pnpm --dir web install"
+  }
+}

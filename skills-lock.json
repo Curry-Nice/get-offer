@@ -1,0 +1,65 @@
+{
+  "version": 1,
+  "skills": {
+    "Interview Prep Generator": {
+      "source": "splash0047/resume-generator",
+      "sourceType": "github",
+      "skillPath": "skills/interview-prep-generator/SKILL.md",
+      "computedHash": "f016f936074c5e2e22512a8b8b7afa32e904995f6b5f8e2df440ed9ee11abeb6"
+    },
+    "JD Intelligence Analyzer": {
+      "source": "splash0047/resume-generator",
+      "sourceType": "github",
+      "skillPath": "skills/jd-intelligence-analyzer/SKILL.md",
+      "computedHash": "3345eef151fd4d784568255d1e80b18cbb908c4b814ab8a7f1524f75e386617e"
+    },
+    "Job Description Analyzer": {
+      "source": "splash0047/resume-generator",
+      "sourceType": "github",
+      "skillPath": "skills/job-description-analyzer/SKILL.md",
+      "computedHash": "ff478c88d87ddbfe491dcde329fd5c7a37cd1c29ab60afa85128d414f55dc5b1"
+    },
+    "Resume Quantifier": {
+      "source": "splash0047/resume-generator",
+      "sourceType": "github",
+      "skillPath": "skills/resume-quantifier/SKILL.md",
+      "computedHash": "a30515230466164e3f881baec16f37be4cec6c3f11e8de5ee19669a82dc73ea0"
+    },
+    "interview-preparation": {
+      "source": "zhiweio/resume-as-code",
+      "sourceType": "github",
+      "skillPath": "skills/interview-preparation/SKILL.md",
+      "computedHash": "fd0270e365b05c1a2e151d6695a65fba853d6325406502f046747c1bedc119db"
+    },
+    "resume-ats-optimizer": {
+      "source": "paramchoudhary/resumeskills",
+      "sourceType": "github",
+      "skillPath": "skills/resume-ats-optimizer/SKILL.md",
+      "computedHash": "2e3782b6176807b6d714213a14258bd86ca988d442757674eb86181d81465abd"
+    },
+    "resume-bullet-writer": {
+      "source": "paramchoudhary/resumeskills",
+      "sourceType": "github",
+      "skillPath": "skills/resume-bullet-writer/SKILL.md",
+      "computedHash": "c66df886c061907f50672f506120f716f64c3319ebd7ba306b70e9bb523d1ea8"
+    },
+    "resume-generation": {
+      "source": "zhiweio/resume-as-code",
+      "sourceType": "github",
+      "skillPath": "skills/resume-generation/SKILL.md",
+      "computedHash": "df17a237014ece299a88c431c0a68d1b6fd135b3ddb99b48e88cdcab5b79f327"
+    },
+    "resume-tailor": {
+      "source": "paramchoudhary/resumeskills",
+      "sourceType": "github",
+      "skillPath": "skills/resume-tailor/SKILL.md",
+      "computedHash": "8b740a9d2ba26d33b02f0a6408975ed2aa1c322a6ceede049f06bd27878e1eff"
+    },
+    "timeline-polishing": {
+      "source": "zhiweio/resume-as-code",
+      "sourceType": "github",
+      "skillPath": "skills/timeline-polishing/SKILL.md",
+      "computedHash": "59939499ee2fbf10ee84be8d656961718452de79e7753077b87540a1b7a7448f"
+    }
+  }
+}
